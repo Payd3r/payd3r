@@ -1,5 +1,5 @@
 <a href="https://mauriandrea.it/">
-  <img src="banner.svg" width="100%" alt="Andrea Mauri, sviluppatore web a Como">
+  <img src="banner.png" width="100%" alt="Andrea Mauri, sviluppatore web a Como">
 </a>
 
 ### Ciao, sono Andrea Mauri
@@ -36,5 +36,6 @@ Shopify · Java / Spring Boot · Kotlin
 
 - Laurea magistrale in Informatica, Università di Milano-Bicocca (in corso)
 - Laurea triennale in Informatica, Università dell'Insubria
+- Freelance su Upwork (2022): integrazioni PayPal e Stripe e interventi su una piattaforma di aste online
 
 **Hai un progetto?** [Scrivimi](https://mauriandrea.it/#contatti).
