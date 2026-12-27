@@ -36,6 +36,7 @@ Shopify · Java / Spring Boot · Kotlin
 
 - Laurea magistrale in Informatica, Università di Milano-Bicocca (in corso)
 - Laurea triennale in Informatica, Università dell'Insubria
+- Docente di informatica al Liceo Enrico Fermi di Cantù (2024/2025, supplenza annuale)
 - Freelance su Upwork (2022): integrazioni PayPal e Stripe e interventi su una piattaforma di aste online
 
 **Hai un progetto?** [Scrivimi](https://mauriandrea.it/#contatti).
